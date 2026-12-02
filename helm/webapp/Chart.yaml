@@ -1,0 +1,7 @@
+
+apiVersion: v2
+name: webapp
+description: GitOps-based Kubernetes web application deployment using ArgoCD
+type: application
+version: 0.1.0
+appVersion: "v1"

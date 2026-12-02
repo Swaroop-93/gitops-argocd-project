@@ -3,7 +3,7 @@ replicaCount: 2
 
 image:
   repository: swaroop56/gitops-webapp
-  tag: "v2"
+  tag: "v1"
   pullPolicy: IfNotPresent
 
 service:
